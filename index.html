@@ -305,7 +305,7 @@ function ls(k, v) {
   try { if (v === undefined) { return JSON.parse(localStorage.getItem(k) || 'null'); } localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; }
 }
 var me = ls('hd7_me') || { ten: '', lop: '' };
-var STUDENTS = [{"ten": "Kim Anh", "mk": "anhk"}, {"ten": "Quang Anh", "mk": "anhq"}, {"ten": "Gia Hưng", "mk": "hungg"}, {"ten": "Ngân Khánh", "mk": "khanhn"}, {"ten": "Gia Linh", "mk": "linhg"}, {"ten": "Lộc", "mk": "loc"}, {"ten": "Lê Ngân", "mk": "nganl"}, {"ten": "Thảo Nhi", "mk": "nhit"}, {"ten": "Tâm Như", "mk": "nhut"}, {"ten": "Văn Phong", "mk": "phongv"}, {"ten": "Phong", "mk": "phongd"}, {"ten": "Quang", "mk": "quang"}, {"ten": "Thạch", "mk": "thach"}, {"ten": "Anh Thắng", "mk": "thanga"}, {"ten": "Toán", "mk": "toan"}, {"ten": "Thành", "mk": "thanhd"}];
+var STUDENTS = [{"ten": "Kim Anh", "mk": "anhk"}, {"ten": "Quang Anh", "mk": "anhq"}, {"ten": "Gia Hưng", "mk": "hungg"}, {"ten": "Ngân Khánh", "mk": "khanhn"}, {"ten": "Gia Linh", "mk": "linhg"}, {"ten": "Lộc", "mk": "loc"}, {"ten": "Lê Ngân", "mk": "nganl"}, {"ten": "Thảo Nhi", "mk": "nhit"}, {"ten": "Tâm Như", "mk": "nhut"}, {"ten": "Văn Phong", "mk": "phongv"}, {"ten": "Phong", "mk": "phongd"}, {"ten": "Quang", "mk": "quang"}, {"ten": "Thạch", "mk": "thach"}, {"ten": "Anh Thắng", "mk": "thanga"}, {"ten": "Toán", "mk": "toan"}, {"ten": "Thành", "mk": "thanhd"}, {"ten": "Duy Lực", "mk": "lucd"}, {"ten": "Quang Thanh", "mk": "thanhq"}];
 var dn = ls('hd7_dn') || null;   /* ten hoc sinh da dang nhap bang mat khau */
 var loginMsg = '';
 function normMk(v) { return String(v).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').replace(/\s+/g, '').toLowerCase(); }
